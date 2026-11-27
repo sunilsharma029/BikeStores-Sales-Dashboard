@@ -237,8 +237,8 @@ into an interactive sales performance dashboard.
 
 - 📧 **Email:** [sunilsharma.analytics@gmail.com](mailto:sunilsharma.analytics@gmail.com)
 - 📱 **Phone:** +91 9352628954
-- 💼 **LinkedIn:** [SunilSharma](https://www.linkedin.com/in/sunil-sharma-31003143a/)
-- 🐙 **GitHub:** [sunilsharma029](https://github.com/sunilsharma029)
+- 💼 **LinkedIn:** [linkedin.com/in/sunil-sharma-31003143a](https://www.linkedin.com/in/sunil-sharma-31003143a)
+- 🐙 **GitHub:** [github.com/sunilsharma029](https://github.com/sunilsharma029)
 
 ------------------------------------------------------------------------
 
